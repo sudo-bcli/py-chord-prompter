@@ -1,5 +1,9 @@
 # PyChordPrompter
 
+![showcase](showcase.gif)
+
+[中文说明](README_CN.md)
+
 PyChordPrompter is a small command-line singing practice tool.
 It displays chord prompts and lyric fragments in the terminal while playing MIDI accompaniment.
 

@@ -1,5 +1,9 @@
 # PyChordPrompter
 
+![showcase](showcase.gif)
+
+[English README](README.md)
+
 PyChordPrompter 是一个命令行练歌小工具：
 它会在控制台里同步显示和弦与歌词提示，并播放伴奏和弦，帮助你边唱边练。
 
