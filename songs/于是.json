@@ -1,0 +1,36 @@
+{
+  "metadata":{
+    "title": "于是 (then)",
+    "artist": "郑润泽 (Zheng RunZe)",
+    "transcriber":{
+      "name": "Benjamin Lee",
+      "email": "57942434+sudo-bcli@users.noreply.github.com"
+    },
+     "language": "zh-CN"
+  },
+  "transpose_shift":-3,
+  "tempo_bpm": 75,
+  "count_in_note": "C6",
+  "default_instrument": "piano",
+  "backing_progression": 
+  [
+    { "chord": "C",  "length": 4.0, "lyric": "窗外下着雨房间里", "group": 1 },
+    { "chord": "F",  "length": 4.0, "lyric": "依然很冷清", "group": 1 },
+    { "chord": "Fm", "length": 4.0, "lyric": "等着你出现从来没改", "group": 2 },
+    { "chord": "C",  "length": 4.0, "lyric": "变", "group": 2 },
+    { "chord": "C",  "length": 4.0, "lyric": "昨晚想到你被寂寞", "group": 3 },
+    { "chord": "F",  "length": 4.0, "lyric": "包裹的恐惧", "group": 3 },
+    { "chord": "F",  "length": 2.0, "lyric": "等待黎明", "group": 4 },
+    { "chord": "Fm", "length": 2.0, "lyric": "等待深爱的", "group": 4 },
+    { "chord": "C",  "length": 3.0, "lyric": "你", "group": 4 }
+  ],
+  "chord_library": {
+    "C": ["C3", "E3", "G3", "C4"],
+    "D": ["D3", "F#3", "A3", "D4"],
+    "F": ["F3", "A3", "C4", "F4"],
+    "Fm": ["F3", "Ab3", "C4", "F4"],
+    "G": ["G3", "B3", "D4", "G4"],
+    "Em": ["E3", "G3", "B3", "E4"],
+    "Am": ["A2", "C3", "E3", "C4"]
+  }
+}

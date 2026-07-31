@@ -1,0 +1,44 @@
+{
+  "metadata":{
+    "title": "APT",
+    "artist": "ROSÉ, Bruno Mars",
+    "transcriber":{
+      "name": "Benjamin Lee",
+      "email": "57942434+sudo-bcli@users.noreply.github.com"
+    },
+     "language": "en-US"
+  },
+  "transpose_shift":-3,
+  "tempo_bpm": 65,
+  "count_in_note": "C6",
+  "default_instrument": "piano",
+  "backing_progression": 
+  [
+    { "chord": "F",  "length": 2.0, "lyric": "Don't you want me like I", "group": 1 },
+    { "chord": "G",  "length": 2.0, "lyric": "want you, baby", "group": 1 },
+    { "chord": "Am",  "length": 2.0, "lyric": "Don't you need me like I", "group": 2 },
+    { "chord": "C",  "length": 2.0, "lyric": "need you now", "group": 2 },
+    { "chord": "F", "length": 2.0, "lyric": "Sleep tomorrow but to-", "group": 3 },
+    { "chord": "G", "length": 2.0, "lyric": "night go crazy", "group": 3 },   
+    { "chord": "Am",  "length": 2.0, "lyric": "All you gotta do is just", "group": 4 },
+    { "chord": "C",  "length": 2.0, "lyric": "meet me at the", "group": 4 },
+    { "chord": "F",  "length": 2.0, "lyric": "Apateu Apateu", "group": 5 },
+    { "chord": "G",  "length": 2.0, "lyric": "Apateu Apateu ", "group": 5 },
+    { "chord": "Am/C",  "length": 2.0, "lyric": "Apateu Apateu", "group": 5 },
+    { "chord": "C", "length": 2.0, "lyric": "Uh, uh huh uh huh", "group": 5 },
+    { "chord": "F",  "length": 2.0, "lyric": "Apateu Apateu", "group": 6 },
+    { "chord": "G",  "length": 2.0, "lyric": "Apateu Apateu ", "group": 6 },
+    { "chord": "Am/C",  "length": 2.0, "lyric": "Apateu Apateu", "group": 6 },
+    { "chord": "C", "length": 2.0, "lyric": "Uh, uh huh uh huh", "group": 6 }
+  ],
+  "chord_library": {
+    "C": ["C3", "E3", "G3", "C4"],
+    "D": ["D3", "F#3", "A3", "D4"],
+    "F": ["F3", "A3", "C4", "F4"],
+    "Fm": ["F3", "Ab3", "C4", "F4"],
+    "G": ["G3", "B3", "D4", "G4"],
+    "Em": ["E3", "G3", "B3", "E4"],
+    "Am": ["A2", "C3", "E3", "C4"],
+    "Am/C": ["C3", "E3", "A3", "C4"]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "metadata":{
+    "title": "花海 (Flora Sea)",
+    "artist": "周杰伦 (Jay Chou)",
+    "language": "zh-CN",
+    "transcriber":{
+      "name": "Benjamin Lee",
+      "email": "57942434+sudo-bcli@users.noreply.github.com"
+    }
+  },
+  "transpose_shift":2,
+  "tempo_bpm": 90,
+  "count_in_note": "C6",
+  "default_instrument": "piano",
+  "backing_progression": 
+  [
+    { "chord": "C",  "length": 4, "lyric": "静止了，所有的" , "group": 1},
+    { "chord": "Em",  "length": 4, "lyric": "花开" , "group": 1},
+    { "chord": "Edim", "length": 4, "lyric": "遥远了，清晰的" , "group": 2},
+    { "chord": "F",  "length": 4, "lyric": "爱" , "group": 2},
+    { "chord": "Fm",  "length": 4, "lyric": "天郁闷，爱却很" , "group": 3},
+    { "chord": "C",  "length": 4, "lyric": "喜欢" , "group": 3},
+    { "chord": "Dm",  "length": 4, "lyric": "那时候，我不懂" , "group": 4},
+    { "chord": "G",  "length": 4, "lyric": "这叫爱" , "group": 4},
+    { "chord": "C",  "length": 4, "lyric": "你喜欢，站在那" , "group": 5},
+    { "chord": "Em",  "length": 4, "lyric": "窗台" , "group": 5},
+    { "chord": "Edim", "length": 4, "lyric": "你好久，都没再" , "group": 6},
+    { "chord": "F",  "length": 4, "lyric": "来" , "group": 6},
+    { "chord": "Fm", "length": 4, "lyric": "彩色的，时间染", "group":7 },
+    { "chord": "Em",  "length": 2, "lyric": "上空" , "group": 7},
+    { "chord": "Am",  "length": 2, "lyric": "白" ,"group":7},
+    { "chord": "F", "length": 2, "lyric": "是你留的", "group":8},
+    { "chord": "G",  "length": 2, "lyric": "泪晕" , "group":8},
+    { "chord": "C",  "length": 2  , "lyric": "开" , "group":8}
+
+  ],
+  "chord_library": {
+    "C": ["C3", "E3", "G3", "C4"],
+    "F": ["F3", "A3", "C4", "F4"],
+    "Edim": ["E3", "G3", "Bb3", "E4"],
+    "Em": ["E3", "G3", "B3", "E4"],
+    "Dm": ["D3", "F3", "A3", "D4"],
+    "G": ["G3", "B3", "D4", "G4"],
+    "Fm": ["F3", "Ab3", "C4", "F4"],
+    "Am": ["A2", "C3", "E3", "C4"]
+  }
+}
